@@ -1,0 +1,8 @@
+Hello
+Thank you
+Yes
+No
+Please repeat
+I cannot speak
+Nice to meet you
+Goodbye
